@@ -1,0 +1,10 @@
+{
+  "name": "MechanicsAtlas",
+  "tree": {
+    "$className": "DataModel",
+    "Workspace": {"$className":"Workspace","AtlasWorld":{"$path":"world/AtlasWorld.rbxmx"}},
+    "ReplicatedStorage": {"$className":"ReplicatedStorage","AtlasShared":{"$path":"src/shared"}},
+    "ServerScriptService": {"$className":"ServerScriptService","AtlasServer":{"$path":"src/server"}},
+    "StarterPlayer": {"$className":"StarterPlayer","$properties":{"EnableMouseLockOption":false},"StarterPlayerScripts":{"$className":"StarterPlayerScripts","$path":"src/client"}}
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "static_parts": 6253,
+  "script_count": 18,
+  "sources": [
+    "src/shared/Catalog.lua",
+    "src/shared/GardenLayout.lua",
+    "src/shared/GardenPlan.lua",
+    "src/shared/SeededRandom.lua",
+    "src/shared/Zones.lua",
+    "src/server/Account.lua",
+    "src/server/Combat.lua",
+    "src/server/Config.lua",
+    "src/server/Gameplay.server.lua",
+    "src/server/LeaseStore.lua",
+    "src/server/Navigator.lua",
+    "src/server/RateLimiter.lua",
+    "src/server/Rig.lua",
+    "src/server/Signage.lua",
+    "src/server/Util.lua",
+    "src/server/WorldSystems.lua",
+    "src/client/Coast.client.lua",
+    "src/client/Main.client.lua"
+  ],
+  "zones": 8
+}

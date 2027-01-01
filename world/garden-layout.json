@@ -1,0 +1,16 @@
+{
+  "terminals": [
+    {"id":"GardenConsole","x":-27,"z":19,"yaw":0.16,"caption":"GROW"},
+    {"id":"DayNightConsole","x":27,"z":19,"yaw":-0.16,"caption":"LIGHT"}
+  ],
+  "courtyardHalfWidth":5.75,
+  "courtyardHalfDepth":5.25,
+  "trees": [
+    {"x":-15,"z":-25,"height":12,"tone":"rose","radius":5.55},
+    {"x":-31,"z":-8,"height":10,"tone":"jade","radius":4.65},
+    {"x":-14,"z":1,"height":11,"tone":"rose","radius":5.10},
+    {"x":15,"z":-25,"height":12,"tone":"rose","radius":5.55},
+    {"x":31,"z":-8,"height":10,"tone":"jade","radius":4.65},
+    {"x":14,"z":1,"height":11,"tone":"rose","radius":5.10}
+  ]
+}

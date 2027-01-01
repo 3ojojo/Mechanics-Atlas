@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Traversal",
+    "name": "Traversal Lab",
+    "position": [
+      -131,
+      -131
+    ],
+    "color": [
+      83,
+      224,
+      225
+    ],
+    "summary": "Sprint, dash, jump pads and a timed checkpoint course.",
+    "code": "Gameplay / Account",
+    "objective": "Finish the five-gate course.",
+    "short": "RUN",
+    "order": 1
+  },
+  {
+    "id": "Combat",
+    "name": "Combat Range",
+    "position": [
+      0,
+      -185
+    ],
+    "color": [
+      255,
+      117,
+      128
+    ],
+    "summary": "A training range with server-checked hits, double-damage headshots and respawning targets.",
+    "code": "Combat / RateLimiter",
+    "objective": "Destroy a training target.",
+    "short": "RANGE",
+    "order": 2
+  },
+  {
+    "id": "AI",
+    "name": "Navigation Yard",
+    "position": [
+      131,
+      -131
+    ],
+    "color": [
+      183,
+      149,
+      255
+    ],
+    "summary": "Send a robot delivery, toggle a barrier and watch its computed path change around the walls.",
+    "code": "Navigator / PathfindingService",
+    "objective": "Send the robot from START to GOAL.",
+    "short": "ROBOT",
+    "order": 3
+  },
+  {
+    "id": "Workshop",
+    "name": "Fabrication Works",
+    "position": [
+      185,
+      0
+    ],
+    "color": [
+      255,
+      196,
+      101
+    ],
+    "summary": "Gather ore and circuits, craft a stamina charge and buy a cosmetic trail with demo credits.",
+    "code": "Account / Gameplay",
+    "objective": "Craft one Pulse Charge.",
+    "short": "FORGE",
+    "order": 4
+  },
+  {
+    "id": "Physics",
+    "name": "Physics Lab",
+    "position": [
+      131,
+      131
+    ],
+    "color": [
+      119,
+      195,
+      255
+    ],
+    "summary": "Ride a constraint-driven lift, push a weighted crate and enter a low-gravity chamber.",
+    "code": "WorldSystems",
+    "objective": "Ride the lift and activate the upper terminal.",
+    "short": "LIFT",
+    "order": 5
+  },
+  {
+    "id": "Puzzle",
+    "name": "Logic Vault",
+    "position": [
+      0,
+      185
+    ],
+    "color": [
+      143,
+      232,
+      158
+    ],
+    "summary": "Solve a three-switch sequence to open a shared vault door. Each player has separate puzzle progress.",
+    "code": "Account / WorldSystems",
+    "objective": "Solve the sequence and open the vault.",
+    "short": "VAULT",
+    "order": 6
+  },
+  {
+    "id": "Worlds",
+    "name": "Procedural Garden",
+    "position": [
+      -131,
+      131
+    ],
+    "color": [
+      239,
+      163,
+      233
+    ],
+    "summary": "Change the seed to regenerate a small landscape and compare the same scene in daylight and at night.",
+    "code": "WorldSystems / SeededRandom",
+    "objective": "Regenerate the garden.",
+    "short": "GARDEN",
+    "order": 7
+  },
+  {
+    "id": "Systems",
+    "name": "Systems Observatory",
+    "position": [
+      -185,
+      0
+    ],
+    "color": [
+      209,
+      221,
+      239
+    ],
+    "summary": "Inspect live client and server counters. Save a memory checkpoint, or use the optional leased cloud save service.",
+    "code": "LeaseStore / Diagnostics",
+    "objective": "Save a checkpoint from this terminal.",
+    "short": "SCOPE",
+    "order": 8
+  }
+]
